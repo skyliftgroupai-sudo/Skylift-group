@@ -36,7 +36,7 @@ const routes = process.argv.slice(2);
 // Use a pre-installed Chromium when one is present (CI images ship one and
 // `npx playwright install` is not always available); otherwise fall back to
 // whatever Playwright resolves on its own.
-const preinstalled = globSync("/opt/pw-browsers/chromium-*/chrome-linux/chrome")[0];
+const preinstalled = globSync("/opt/pw-browsers/chromium-*/chrome-linux*/chrome")[0];
 const browser = await chromium.launch(preinstalled ? { executablePath: preinstalled } : {});
 const results = [];
 

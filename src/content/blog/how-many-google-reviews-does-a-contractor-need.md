@@ -7,6 +7,7 @@ excerpt: "Everyone wants a number. The honest answer is that recency and your lo
 category: "Reviews"
 tags: ["Reviews", "Google Business Profile", "Local SEO", "Home Service Marketing"]
 date: "2026-09-22"
+dateModified: "2026-12-04"
 author: "Sky Lift Group"
 image: "/assets/five-bg.webp"
 imageAlt: "Home service business Google reviews displayed on a phone screen"
@@ -66,11 +67,9 @@ What matters far more than the average is how you respond to the bad ones. Prosp
 
 Make the asking automatic rather than remembered.
 
-The failure is operational, not motivational. Most satisfied customers will leave a review if asked at the right moment in a way that takes thirty seconds. But asking in person puts the burden on a technician who is packing up and thinking about the next job, and the ones who are comfortable asking do not do it every time.
+Whatever number you landed on above, you reach it the same way: every completed job triggers the request, instead of the request happening when somebody thinks of it. A business doing a few jobs a week and asking every time accumulates steadily, and steadily is the pattern that beats occasional bursts.
 
-A text shortly after the job completes, with a direct link, removes the awkwardness for both sides and lets the customer act while the work is fresh. One follow-up a few days later for non-responders. That is the whole system, and it works because it happens every time rather than when someone decides to.
-
-The compounding matters: a business completing a few jobs a week and asking every time accumulates steadily, and steadily is exactly the pattern that outperforms bursts. [Automating the request](/services/reviews) is the difference between intending to ask and asking.
+The mechanics of that — when to send, what the message says, what to do about non-responders, and the shortcuts that get listings penalized — are a longer subject than this post. We cover it in [the walkthrough for making review requests automatic](/blog/automated-review-generation-home-service-business), and [our review service](/services/reviews) is where we set it up for you.
 
 ## Do reviews mentioning my services and towns help?
 

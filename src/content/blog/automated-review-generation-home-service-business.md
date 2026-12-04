@@ -7,7 +7,7 @@ excerpt: "Most contractors ask for reviews inconsistently and get them inconsist
 category: "Reviews"
 tags: ["Reviews", "Google Business Profile", "Local SEO", "Home Service Marketing"]
 date: "2026-08-04"
-dateModified: "2026-09-22"
+dateModified: "2026-12-04"
 author: "Sky Lift Group"
 image: "/assets/five-star.webp"
 imageAlt: "Homeowner leaving a five star review for a home service business on a phone"
@@ -105,9 +105,13 @@ Respond to them, publicly, without arguing. Acknowledge the specific issue, say 
 
 ## Frequently Asked Questions
 
+### How do I get more Google reviews for my contracting business?
+
+Stop relying on your crew to ask and send an automated text shortly after every completed job, with a direct link to your review page. The ask has to happen every time rather than when somebody remembers, because inconsistent asking is what produces inconsistent reviews. One follow-up a few days later for the people who did not respond. Ask every customer, ask for an honest review, and offer nothing in exchange.
+
 ### How many Google reviews does a contractor need?
 
-There is no threshold number, and anyone quoting one is guessing. What matters more is recency and consistency — a steady flow of recent reviews signals an active business, while a large number from years ago signals the opposite. Aim for a system that produces some every month rather than a target total.
+There is no threshold number, and anyone quoting one is guessing. Recency and consistency matter more than any total — a steady flow of recent reviews signals an active business, while a large count from years ago signals the opposite. [Working out a target for your own market](/blog/how-many-google-reviews-does-a-contractor-need) depends on what the businesses already ranking above you have.
 
 ### Is it illegal to pay for Google reviews?
 

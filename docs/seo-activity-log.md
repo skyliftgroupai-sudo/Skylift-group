@@ -17,6 +17,109 @@ the git history and `seo-engagement-report.md` are the record for those.
 
 ---
 
+## 2026-12-04 — Four GSC question queries mapped to the pages already serving them
+
+Owner surfaced four question-shaped queries with a Search Console regex filter and asked
+for them to be covered on existing pages, no new pages. No new URLs, no redirects.
+
+### First: the regex did not change the site
+
+The custom regex is a Search Console **query filter**, applied when reading the report.
+It does not touch the website and did not cause these queries to exist — they were
+already in the data, and the filter made the question-shaped ones visible. Nothing was
+added to the site by setting it.
+
+### Every query already had the right page, and Google already knew it
+
+Pulled `query` x `page` for 2026-09-01 to 12-01 rather than guessing the mapping:
+
+| query | page Google showed | impr | position |
+| --- | --- | --- | --- |
+| how to respond to a missed call by text | `/blog/missed-call-text-back-message-examples` | 4 | 58 |
+| why is my competitor ranking above me in the google map pack in melbourne, fl? | `/blog/competitor-ranking-above-me-google-maps` | 3 | **8** |
+| how to get more google reviews for contractors | `/blog/how-many-google-reviews-does-a-contractor-need` | 1 | 29 |
+| what to say when returning a missed call | `/blog/missed-call-text-back-message-examples` | 1 | 52 |
+
+So no page needed creating and no phrase needed inserting for its own sake. Three
+findings came out of the mapping instead.
+
+### Finding 1 — the map pack page is already working. Left alone.
+
+Position 8 on a long, specific question, with "map pack" in its headings 11 times. At
+position 8, three impressions produce an expected click count well under one, so zero
+clicks here is not a signal of anything. Editing a page that is already on page one to
+chase a query it already ranks for would be churn. **No change made.**
+
+### Finding 2 — a real content gap on the missed-call post: the phone call back
+
+Three queries land on that post asking about the **call**, not the text: "what to say
+when returning a missed call" (52), "how to call back a missed call" (55), "call back
+message" (80). The post is entirely about the text message and says nothing about the
+call back. Added `## What should I say when I call them back?` — opening line, what to
+ask, leading with availability, why a firm phone quote is a trap, confirming by text, and
+what to leave on voicemail. Added three FAQ entries, including ones matching the two
+query phrasings.
+
+### Finding 3 — the two review posts were cannibalizing each other
+
+`automated-review-generation-home-service-business` has the seoTitle "Get More Google
+Reviews as a Contractor" and takes **zero impressions**. The query "how to get more google
+reviews for contractors" goes to `how-many-google-reviews-does-a-contractor-need` instead,
+at position 29.
+
+Cause, found by reading both: the "how many" post's section *How do I get to a useful
+number?* reproduced the other post's argument nearly verbatim — same "failure is
+operational", same "thirty seconds", same technician-packing-up framing. Two pages making
+the same case, so Google picked one, and it picked the one whose title answers a different
+question.
+
+Fixed by removing the duplicated mechanics from the "how many" post and pointing it at the
+dedicated post with a descriptive anchor, and by adding an FAQ to the dedicated post in the
+query's own phrasing. Neither anchor is exact-match.
+
+### Changed
+
+- `src/content/blog/missed-call-text-back-message-examples.md` — call-back section, 3 FAQs
+- `src/content/blog/how-many-google-reviews-does-a-contractor-need.md` — de-duplicated,
+  linked to the dedicated post
+- `src/content/blog/automated-review-generation-home-service-business.md` — query-phrased
+  FAQ, reciprocal link
+- `scripts/smoke-test.mjs` — Chromium glob matched `chrome-linux/` only; this image ships
+  `chrome-linux64/`, so the smoke test could not launch. Now matches both.
+- `dateModified` set to 2026-12-04 on the three edited posts
+
+### Verified
+
+56 pages prerendered. Smoke test 76/76 clean with valid JSON-LD on every route. Audit 0
+critical, 2 pre-existing high (`/book`, `/contact` thin — embed-driven by design).
+Embed-adoption regression 14/14. All nine FAQ entries on the missed-call post and all
+seven on the review post confirmed present in FAQPage schema **and** visible in the
+rendered text, which is what Google's policy requires. Text-only edits, so no layout
+change and CLS is untouched.
+
+### Honest note on expected effect
+
+These four queries total nine impressions and zero clicks over three months. The edits are
+correct on their own terms — a genuine content gap filled and a real cannibalization
+resolved — but nobody should expect traffic to move on this volume. The cannibalization
+fix is the one with upside beyond these four queries, since it frees a page that currently
+earns nothing.
+
+### Repo state worth flagging
+
+`claude/admiring-euler-03b2hc` carries an unmerged rebrand to **Sky Lift LLC /
+skyliftllc.com** (SITE_URL changed, social profiles removed, chat widget removed). It is
+**not deployed** — Vercel production is `main` @ `a472360`, serving skyliftgroup.com, which
+is also the Search Console property these queries come from. This work is on `main`
+accordingly. The rebrand branch and the live line have diverged and will need a decision.
+
+### Next step
+
+Owner decision on the rebrand branch. Still open from 2026-10-21: the five wrong GA4 key
+events, the Ahrefs export for the backlink audit, and the controlled postMessage test.
+
+---
+
 ## 2026-10-09 — Form delivers a real lead; four wrong key events in GA4
 
 ### The form works end to end

@@ -7,6 +7,7 @@ excerpt: "Most missed-call texts fail for the same three reasons. Here's what to
 category: "SMS Marketing"
 tags: ["Missed Calls", "SMS Marketing", "Home Service Marketing", "CRM Automation"]
 date: "2026-09-22"
+dateModified: "2026-12-04"
 author: "Sky Lift Group"
 image: "/assets/missed-call.webp"
 imageAlt: "Example of an automatic text message reply to a missed call from a customer"
@@ -85,6 +86,24 @@ The follow-up should be shorter and should not repeat the first message:
 
 If that gets nothing, stop. A third message converts almost nobody and generates complaints, and complaints affect your carrier standing.
 
+## What should I say when I call them back?
+
+The text buys you the conversation. Returning the call is often what closes it, and most contractors go into that call cold.
+
+Open by naming yourself and the missed call, in that order: "Hi, this is Dave at Miller Plumbing — I saw we missed your call a few minutes ago." You are answering the same question the text answered. They called several companies and may not remember which one they are speaking to.
+
+Then ask what happened rather than what they need. "What's going on over there?" gets you the actual problem. "How can I help you today?" gets you a script.
+
+Three things worth doing on that call:
+
+**Say when you can be there before you talk about anything else.** Availability is the thing they are shopping for. If the answer is today, lead with it.
+
+**Do not quote a number you will have to revise.** A range with the reason attached — "somewhere between X and Y depending on whether the valve needs replacing" — survives contact with the job. A firm price over the phone usually does not.
+
+**Confirm in writing before you hang up.** "I'll text you the time so you have it" takes five seconds and gives them something to look at instead of continuing down their list.
+
+If you reach voicemail, keep it to two sentences and say you have also texted. A voicemail that repeats the whole pitch gets deleted at the second sentence; one that points at a message they can read later gets the reply.
+
 ## How do I know if the message is working?
 
 Track reply rate, not delivery rate.
@@ -142,6 +161,18 @@ It should hand off to a person immediately with the conversation attached. Autom
 ### Should after-hours messages say different things?
 
 Yes. Acknowledging the hour honestly while staying reachable by text beats an automated "we are closed," which tells an urgent customer to call someone else.
+
+### How do I respond to a missed call by text?
+
+Reply within about a minute with your business name first, an acknowledgment that you missed the call, and one question they can answer with one thumb. No link, no price, no opening hours. "Hi, this is Dave at Miller Plumbing — sorry we missed your call. What do you need help with?" is the whole pattern.
+
+### What do I say when returning a missed call?
+
+Name yourself and the missed call before anything else, since they likely called several companies and may not know who is on the line. Ask what happened rather than what they need, lead with when you can be there, and avoid committing to a firm price on the phone. Confirm the appointment by text before you hang up.
+
+### Should I text first or call back first?
+
+Text first, because it arrives in seconds and a call that rings out leaves nothing behind. Call back once the text has gone, or once they reply. The two are not alternatives — the text holds your place while you get to the phone.
 
 ---
 
