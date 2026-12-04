@@ -17,6 +17,66 @@ the git history and `seo-engagement-report.md` are the record for those.
 
 ---
 
+## 2026-12-04 — Recrawl requests: IndexNow set up and submitted; Google still manual
+
+Follow-on from the entry below. No content changes.
+
+### Google cannot be done from here, and that is not a tooling gap on our side
+
+The Search Console API's URL Inspection endpoint is read-only, and Google's Indexing API
+accepts only `JobPosting` and `BroadcastEvent` pages. "Request indexing" is a UI action.
+Owner has the three URLs and the steps.
+
+### Index status read first (free, read-only)
+
+All three posts: verdict PASS, `Submitted and indexed`, `INDEXING_ALLOWED`, robots allowed,
+our canonical matches Google's, fetched successfully, discovered via the sitemap. Nothing
+is blocked. The real number is **last crawl: 2026-09-22, 09-22 and 09-21** — roughly two
+and a half months stale, which is why a manual request is worth the ninety seconds.
+
+Rich results detected: Breadcrumbs only. No FAQ rich result, which is expected — Google
+restricted FAQ rich results to authoritative sources in 2023. The FAQ content still earns
+its place for relevance and for the reader; it is not there for a rich snippet.
+
+### Sitemap recrawl signal verified, not assumed
+
+`lastmod` is 2026-12-04 on exactly the three edited posts, and still 2026-09-30 on
+`competitor-ranking-above-me-google-maps`, which was deliberately left alone. That is the
+generator behaving correctly: it derives `lastmod` from each file's git commit date, so
+dates move only for pages that actually changed. A local copy showed stale dates earlier
+only because that build ran before the commit existed.
+
+### IndexNow: set up and submitted
+
+Covers Bing, Yandex, Seznam, Naver and Yep. **Google does not participate**, so this does
+nothing for the four queries being worked on — it was done at the owner's explicit
+request, with that limitation stated first.
+
+1. Key issued: `7049d7918b1847da9895c13e234b929e`. First submit failed as expected — no key
+   file at the root.
+2. Published `public/7049d7918b1847da9895c13e234b929e.txt`, 32 bytes, the key alone, no
+   trailing newline. Verified it lands at the dist root. Vercel's `cleanUrls` only strips
+   `.html`, so a root `.txt` is served as-is. Commit `b8a45b9`, deployed READY.
+3. Resubmitted: **3 URLs submitted, status `submitted`**, key file accepted.
+
+The key is designed to be publicly hosted — it is an ownership proof, not a credential, and
+committing it exposes nothing.
+
+### Not verified from here
+
+The live key file and sitemap could not be fetched to confirm by eye: container egress is
+still blocked and `https://www.skyliftgroup.com/` returns `000`. What stands behind the
+claims above is the deployed build artifact plus IndexNow's own acceptance, which implies
+it reached the key file. Receipt by each engine is not confirmed and will not be.
+
+### Next step
+
+Owner clicks Request indexing on the three URLs in Search Console. Everything else from
+2026-10-21 remains open: the five wrong GA4 key events, the Ahrefs export, the controlled
+postMessage test, and the unmerged skyliftllc.com rebrand branch.
+
+---
+
 ## 2026-12-04 — Four GSC question queries mapped to the pages already serving them
 
 Owner surfaced four question-shaped queries with a Search Console regex filter and asked
